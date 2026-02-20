@@ -1,0 +1,11 @@
+/home/benedefi/Desktop/bots/bot-1/engine/target/release/deps/alloy_signer-1dbe9b0ef8579f36.d: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/error.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/signer.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/utils.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/../README.md
+
+/home/benedefi/Desktop/bots/bot-1/engine/target/release/deps/liballoy_signer-1dbe9b0ef8579f36.rlib: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/error.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/signer.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/utils.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/../README.md
+
+/home/benedefi/Desktop/bots/bot-1/engine/target/release/deps/liballoy_signer-1dbe9b0ef8579f36.rmeta: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/error.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/signer.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/utils.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/../README.md
+
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/lib.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/error.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/signer.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/utils.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-signer-0.8.3/src/../README.md:

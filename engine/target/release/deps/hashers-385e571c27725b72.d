@@ -1,0 +1,11 @@
+/home/benedefi/Desktop/bots/bot-1/engine/target/release/deps/hashers-385e571c27725b72.d: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/jenkins/mod.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/jenkins/spooky_hash.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/pigeon.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/oz.rs
+
+/home/benedefi/Desktop/bots/bot-1/engine/target/release/deps/libhashers-385e571c27725b72.rlib: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/jenkins/mod.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/jenkins/spooky_hash.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/pigeon.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/oz.rs
+
+/home/benedefi/Desktop/bots/bot-1/engine/target/release/deps/libhashers-385e571c27725b72.rmeta: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/jenkins/mod.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/jenkins/spooky_hash.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/pigeon.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/oz.rs
+
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/lib.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/jenkins/mod.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/jenkins/spooky_hash.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/pigeon.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashers-1.0.1/src/oz.rs:

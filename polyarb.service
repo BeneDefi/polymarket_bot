@@ -1,0 +1,18 @@
+[Unit]
+Description=PolyArb Sophisticated Arbitrage Engine
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/polyarb/engine
+# Execute the optimized binary directly
+ExecStart=/usr/local/bin/polyarb-engine
+Restart=always
+RestartSec=5
+LimitNOFILE=65536
+Environment=RUST_LOG=info
+EnvironmentFile=/opt/polyarb/.env
+
+[Install]
+WantedBy=multi-user.target

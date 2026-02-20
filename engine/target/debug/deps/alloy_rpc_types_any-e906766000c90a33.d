@@ -1,0 +1,9 @@
+/home/benedefi/Desktop/bots/bot-1/engine/target/debug/deps/alloy_rpc_types_any-e906766000c90a33.d: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/transaction/mod.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/transaction/receipt.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/block.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/../README.md
+
+/home/benedefi/Desktop/bots/bot-1/engine/target/debug/deps/liballoy_rpc_types_any-e906766000c90a33.rmeta: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/transaction/mod.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/transaction/receipt.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/block.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/../README.md
+
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/lib.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/transaction/mod.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/transaction/receipt.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/block.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rpc-types-any-0.8.3/src/../README.md:

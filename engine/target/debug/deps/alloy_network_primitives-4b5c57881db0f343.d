@@ -1,0 +1,9 @@
+/home/benedefi/Desktop/bots/bot-1/engine/target/debug/deps/alloy_network_primitives-4b5c57881db0f343.d: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/traits.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/block.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/tx_builders.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/../README.md
+
+/home/benedefi/Desktop/bots/bot-1/engine/target/debug/deps/liballoy_network_primitives-4b5c57881db0f343.rmeta: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/traits.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/block.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/tx_builders.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/../README.md
+
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/lib.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/traits.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/block.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/tx_builders.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-network-primitives-0.8.3/src/../README.md:

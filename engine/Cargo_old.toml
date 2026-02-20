@@ -1,0 +1,56 @@
+[package]
+name = "engine"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "engine"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+axum = "0.7"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tower-http = { version = "0.5", features = ["cors"] }
+chrono = { version = "0.4", features = ["serde"] }
+reqwest = { version = "0.12", features = ["json"] }
+rand = "0.8"
+rust_decimal = { version = "1", features = ["serde-float"] }
+rust_decimal_macros = "1"
+anyhow = "1"
+thiserror = "1"
+dotenv = "0.15"
+futures = "0.3"
+futures-util = "0.3"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+parking_lot = "0.12"
+dashmap = "6.0"
+uuid = { version = "1", features = ["v4", "serde"] }
+tokio-tungstenite = { version = "0.24", features = ["native-tls"] }
+alloy = { version = "0.8", features = [
+    "signers",
+    "signer-local",
+    "providers",
+    "provider-http",
+    "provider-ws",
+    "contract",
+    "rpc-types",
+    "network",
+    "consensus",
+    "sol-types",
+] }
+alloy-sol-types = "0.8"
+url = "2"
+jsonwebtoken = "9"
+uuid = { version = "1", features = ["v4", "serde"] }
+hmac = "0.12"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

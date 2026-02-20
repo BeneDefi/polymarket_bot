@@ -1,0 +1,7 @@
+/home/benedefi/Desktop/bots/bot-1/engine/target/debug/deps/rustc_hex-99d420ad09009f5e.d: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc-hex-2.1.0/src/lib.rs
+
+/home/benedefi/Desktop/bots/bot-1/engine/target/debug/deps/librustc_hex-99d420ad09009f5e.rlib: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc-hex-2.1.0/src/lib.rs
+
+/home/benedefi/Desktop/bots/bot-1/engine/target/debug/deps/librustc_hex-99d420ad09009f5e.rmeta: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc-hex-2.1.0/src/lib.rs
+
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc-hex-2.1.0/src/lib.rs:

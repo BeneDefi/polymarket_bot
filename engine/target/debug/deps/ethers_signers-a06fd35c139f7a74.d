@@ -1,0 +1,9 @@
+/home/benedefi/Desktop/bots/bot-1/engine/target/debug/deps/ethers_signers-a06fd35c139f7a74.d: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/wallet/mod.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/wallet/mnemonic.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/wallet/private_key.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/../README.md
+
+/home/benedefi/Desktop/bots/bot-1/engine/target/debug/deps/libethers_signers-a06fd35c139f7a74.rmeta: /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/lib.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/wallet/mod.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/wallet/mnemonic.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/wallet/private_key.rs /home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/../README.md
+
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/lib.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/wallet/mod.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/wallet/mnemonic.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/wallet/private_key.rs:
+/home/benedefi/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ethers-signers-2.0.14/src/../README.md:

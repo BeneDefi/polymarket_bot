@@ -1,0 +1,77 @@
+# Rust build artifacts
+target/
+Cargo.lock
+**/*.rs.bk
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+
+# Data directories
+data/
+*.db
+*.sqlite
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Documentation
+README.md
+docs/
+
+# Test files
+tests/
+**/*_test.rs
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Security files
+*.pem
+*.key
+*.crt
+private_keys/
+
+# Backup files
+*.bak
+*.backup
+
+# Node modules (if any frontend)
+node_modules/
+
+# Build cache
+.cache/
+build/
+
+# Coverage reports
+coverage/
+*.profraw
+
+# Rust toolchain files
+rust-toolchain
+rustfmt.toml
+clippy.toml
